@@ -1,3 +1,5 @@
 Paulene Patrisha Pare
-parep@oregonstate.edu
+paprep@oregonstate.edu
 pink
+19
+Jonas Brothers
